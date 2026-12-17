@@ -1,0 +1,127 @@
+{
+  "campanha": "KRATEUS — 17 a 26/12/2026",
+  "fuso": "America/Fortaleza",
+  "publicBase": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez",
+  "itens": [
+    {
+      "id": "story-s1",
+      "data": "2026-12-17",
+      "hora": "10:00",
+      "tipo": "story",
+      "urls": ["https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/stories/story-s1-17-12-automacao.jpg"]
+    },
+    {
+      "id": "carrossel-01-18-12",
+      "data": "2026-12-18",
+      "hora": "10:00",
+      "tipo": "carrossel",
+      "legenda": "carrossel-01-18-12",
+      "urls": [
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-01/slide-01.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-01/slide-02.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-01/slide-03.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-01/slide-04.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-01/slide-05.jpg"
+      ]
+    },
+    {
+      "id": "carrossel-02-19-12",
+      "data": "2026-12-19",
+      "hora": "10:00",
+      "tipo": "carrossel",
+      "legenda": "carrossel-02-19-12",
+      "urls": [
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-02/slide-01.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-02/slide-02.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-02/slide-03.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-02/slide-04.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-02/slide-05.jpg"
+      ]
+    },
+    {
+      "id": "story-s2",
+      "data": "2026-12-19",
+      "hora": "10:00",
+      "tipo": "story",
+      "urls": ["https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/stories/story-s2-19-12-mito-automacao.jpg"]
+    },
+    {
+      "id": "reel-02-20-12",
+      "data": "2026-12-20",
+      "hora": "10:00",
+      "tipo": "reel",
+      "legenda": "reel-02-20-12",
+      "video": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/reels/reel-02-sites.mp4",
+      "capa": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/capas/capa-sites.jpg"
+    },
+    {
+      "id": "story-s3",
+      "data": "2026-12-20",
+      "hora": "10:00",
+      "tipo": "story",
+      "urls": ["https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/stories/story-s3-20-12-site-que-vende.jpg"]
+    },
+    {
+      "id": "carrossel-03-21-12",
+      "data": "2026-12-21",
+      "hora": "10:00",
+      "tipo": "carrossel",
+      "legenda": "carrossel-03-21-12",
+      "urls": [
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-03/slide-01.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-03/slide-02.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-03/slide-03.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-03/slide-04.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-03/slide-05.jpg"
+      ]
+    },
+    {
+      "id": "carrossel-04-22-12",
+      "data": "2026-12-22",
+      "hora": "10:00",
+      "tipo": "carrossel",
+      "legenda": "carrossel-04-22-12",
+      "urls": [
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-04/slide-01.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-04/slide-02.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-04/slide-03.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-04/slide-04.jpg",
+        "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/carrossel-04/slide-05.jpg"
+      ]
+    },
+    {
+      "id": "reel-03-23-12",
+      "data": "2026-12-23",
+      "hora": "10:00",
+      "tipo": "reel",
+      "legenda": "reel-03-23-12",
+      "video": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/reels/reel-03-sistemas.mp4",
+      "capa": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/capas/capa-sistemas.jpg"
+    },
+    {
+      "id": "natal-01-24-12",
+      "data": "2026-12-24",
+      "hora": "10:00",
+      "tipo": "image",
+      "legenda": "natal-01-24-12",
+      "urls": ["https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/natal-01/natal-01.jpg"]
+    },
+    {
+      "id": "natal-02-25-12",
+      "data": "2026-12-25",
+      "hora": "10:00",
+      "tipo": "image",
+      "legenda": "natal-02-25-12",
+      "urls": ["https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/natal-02/natal-02.jpg"]
+    },
+    {
+      "id": "reel-04-26-12",
+      "data": "2026-12-26",
+      "hora": "10:00",
+      "tipo": "reel",
+      "legenda": "reel-04-26-12",
+      "video": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/reels/reel-04-aplicativos.mp4",
+      "capa": "https://ugabrielbento.github.io/krateus-media/campanha-17-26-dez/capas/capa-aplicativos.jpg"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+name: Publicar campanha KRATEUS (API Meta)
+
+on:
+  schedule:
+    # 13:00 UTC = 10:00 America/Fortaleza (UTC-3). Roda de 18 a 26/12; o script só publica itens datados em 2026.
+    - cron: '0 13 18-26 12 *'
+  workflow_dispatch:
+    inputs:
+      item:
+        description: 'ID do item (ex.: carrossel-01-18-12) ou "auto"'
+        required: false
+        default: 'auto'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-campanha-krateus
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Publicar pela API oficial
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION }}
+          ITEM: ${{ github.event_name == 'workflow_dispatch' && inputs.item || 'auto' }}
+        run: |
+          if [ -n "$ITEM" ] && [ "$ITEM" != "auto" ]; then
+            node automacao/publish-campaign.mjs --item="$ITEM" --state=automacao/state.json
+          else
+            node automacao/publish-campaign.mjs --auto --state=automacao/state.json
+          fi
+
+      - name: Salvar estado de deduplicação
+        if: always()
+        run: |
+          git config user.name "krateus-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- automacao/state.json; then
+            git add automacao/state.json
+            git commit -m "chore: estado de publicacao $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
