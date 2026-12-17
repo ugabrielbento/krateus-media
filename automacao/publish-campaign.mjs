@@ -65,7 +65,7 @@ function loadConfig() {
   const cfgPath = join(ROOT, '.secrets', 'campaign-config.json');
   let file = {};
   if (existsSync(cfgPath)) {
-    try { file = JSON.parse(readFileSync(cfgPath, 'utf8')); } catch { file = {}; }
+    try { file = JSON.parse(readFileSync(cfgPath, 'utf8').replace(/^\uFEFF/, '')); } catch { file = {}; }
   }
   const pick = (...vals) => vals.find((v) => v !== undefined && v !== null && v !== ''); 
   return {
