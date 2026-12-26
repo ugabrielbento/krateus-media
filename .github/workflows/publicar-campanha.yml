@@ -2,12 +2,15 @@ name: Publicar campanha KRATEUS (API Meta)
 
 on:
   schedule:
-    # 13:00 UTC = 10:00 America/Fortaleza (UTC-3). Roda de 18 a 26/12; o script só publica itens datados em 2026.
-    - cron: '0 13 18-26 12 *'
+    # 12:30 UTC = 09:30 America/Fortaleza (UTC-3). Com o atraso tipico do GitHub Actions
+    # (28-49 min), a publicacao cai por volta de 10:00-10:20 no horario de Fortaleza.
+    # Semana 27/12/2026 a 02/01/2027 (a agenda em automacao/agenda-publicacao.json define os itens do dia).
+    - cron: '30 12 27-31 12 *'
+    - cron: '30 12 1-2 1 *'
   workflow_dispatch:
     inputs:
       item:
-        description: 'ID do item (ex.: carrossel-01-18-12) ou "auto"'
+        description: 'ID do item (ex.: carrossel-05-27-12) ou "auto"'
         required: false
         default: 'auto'
 
@@ -44,7 +47,7 @@ jobs:
             node automacao/publish-campaign.mjs --auto --state=automacao/state.json
           fi
 
-      - name: Salvar estado de deduplicação
+      - name: Salvar estado de deduplicacao
         if: always()
         run: |
           git config user.name "krateus-bot"
